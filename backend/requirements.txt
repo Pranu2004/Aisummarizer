@@ -1,0 +1,5 @@
+django
+djangorestframework
+django-cors-headers
+pypdf2
+nltk
